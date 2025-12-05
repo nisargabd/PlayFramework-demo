@@ -1,0 +1,5 @@
+GET     /courses            controllers.CourseController.listAll(request: Request)
+GET     /courses/:id        controllers.CourseController.getById(request: Request, id: Long)
+POST    /courses            controllers.CourseController.create(request: Request)
+PUT     /courses/:id        controllers.CourseController.update(request: Request, id: Long)
+DELETE  /courses/:id        controllers.CourseController.delete(id: Long)
